@@ -1122,7 +1122,6 @@ class AFC_moonraker:
             self.logger.debug(f"{e}")
             error = True
         return error
-
 class AFC_PrintFileMetaData:
     """
     Wraps moonraker's file metadata lookup for the file currently being printed,
